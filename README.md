@@ -1,80 +1,45 @@
+# Hi, I'm Aadi Jain 👋
 
-# Aadi Jain
+### AI engineering · Full-stack development · Intelligent automation
 
-### AI Engineering · Full-Stack Development · Intelligent Automation
+![AI Engineering](https://img.shields.io/badge/AI-Engineering-6D5DF6?style=for-the-badge) ![Full Stack](https://img.shields.io/badge/Full--Stack-Development-087EA4?style=for-the-badge) ![Automation](https://img.shields.io/badge/Intelligent-Automation-EC8B24?style=for-the-badge)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+AI-powered+products;Engineering+intelligent+agents;Automating+real-world+workflows;Turning+ideas+into+working+software)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aadij317/)
-[![GitHub](https://img.shields.io/badge/GitHub-aadij317-181717?style=flat-square&logo=github)](https://github.com/aadij317)
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aadij317/)
 
 ---
 
-## About
+## 🚀 From idea to working product
 
-Computer Science student specializing in AI & Data Science.
+I'm a B.Tech student in AI & Data Science and founder of SDN AI Solutions. I build AI-powered applications, backend systems and automation that turn practical problems into useful products.
 
-I build AI-powered applications, intelligent agents, automation workflows and full-stack software focused on practical problems.
+🤖 **Focus:** AI agents, LLM integrations, APIs and workflow automation.
 
-- Building AI applications and agents.
-- Developing backend systems and full-stack products.
-- Exploring LLMs, automation and developer infrastructure.
-- Open to international engineering opportunities and collaborations.
+⚡ **Experience:** Built production business-analysis automation at SureWay AI.
 
 ---
 
-## Selected Projects
+## ✨ Selected builds
 
-### Reeler
-AI-powered video advertisement generation from product URLs, with a browser-based editor.
+**🎬 [Reeler](https://github.com/aadij317/reeler-prototype-v1)** — A prototype turning product URLs into short-form video ads with a browser-based editor.
 
-[Explore repository →](https://github.com/aadij317/reeler-prototype-v1)
+**🏛️ [Saral Sahayak](https://github.com/aadij317/Saral-Sahayak)** — A multilingual WhatsApp assistant for understanding and responding to official communications.
 
-### Bureaucracy Translator
-An AI agent that translates complex official communications into simple Hinglish through Telegram.
+**🛡️ [Ruko](https://github.com/aadij317/Ruko)** — A Telegram bot for checking suspicious financial pitches; a Top 10 project at SANGYAN Hackathon.
 
-[Explore repository →](https://github.com/aadij317/Bureaucracy-Translator)
+**🤖 [Bureaucracy Translator](https://github.com/aadij317/Bureaucracy-Translator)** — Makes official emails easier to understand in plain Hinglish on Telegram, with escalation support.
 
-### WhatsApp Invoice Automation
-Converts WhatsApp messages into professional PDF invoices and automates email delivery.
+**🧾 [WhatsApp Invoice Automation](https://github.com/aadij317/whatsapp-invoice-automation)** — An AI-assisted workflow for generating PDF invoices and delivering them by email.
 
-[Explore repository →](https://github.com/aadij317/whatsapp-invoice-automation)
-
-### Saral-Sahayak
-A multilingual AI-powered WhatsApp assistant for simplifying official communications.
-
-[Explore repository →](https://github.com/aadij317/Saral-Sahayak)
+**📋 [LeadDesk Mini](https://github.com/aadij317/LeadDesk-Mini)** — A lead-capture form and protected admin dashboard built with Next.js and Supabase.
 
 ---
 
-## Technologies
+## 🧰 Toolkit
 
-![Skills](https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,flask,fastapi,mysql,git,github,vscode&perline=7)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-**Interests:** AI Agents · LLM Applications · Backend Engineering · API Integrations · Workflow Automation
+🌱 I work with LLM integrations, APIs and workflow automation to turn ideas into usable products.
 
----
-
-## GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aadij317&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aadij317&layout=compact&theme=tokyonight&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aadij317&theme=tokyo-night&hide_border=true&area=true)
-
----
-
-## Contribution Journey
-
-![Contribution Snake](https://raw.githubusercontent.com/aadij317/aadij317/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## Let's Connect
-
-Interested in AI engineering, developer tools, automation and building useful products.
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aadij317/)
-
-*Build thoughtfully. Ship consistently. Keep improving.*
+🤝 Open to paid remote internships, junior engineering roles and selected collaborations. [Let's connect on LinkedIn](https://www.linkedin.com/in/aadij317/).
